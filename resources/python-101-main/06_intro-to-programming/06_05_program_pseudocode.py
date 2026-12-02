@@ -7,6 +7,7 @@
 # For now, just practice breaking larger tasks into smaller steps
 # and writing out your thoughts in pseudocode.
 
+#CnC speed and feeds calculater
 # Ask the user what material they are machining.
 # Ask for the cutting tool diamter. 
 # Ask for the cutting speed.

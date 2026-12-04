@@ -1,10 +1,11 @@
 print("h" + "e" + "l" + "l" + "o")
 
+#
 job = "coding"
 location = "nomad"
 print(job + location)
 
-
+#
 word_1 = "I"
 word_2 = "like"
 word_3 = "ice_cream"

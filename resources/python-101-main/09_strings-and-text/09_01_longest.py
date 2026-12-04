@@ -13,3 +13,4 @@ print(len(longest_german_word))
 print(len(longest_hungarian_word))
 print(len(longest_finnish_word))
 print(len(strong_password))
+#strong_password is thee longest string with 64 characters.

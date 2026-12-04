@@ -2,3 +2,7 @@
 # with the help of string slicing.
 
 palindrome = "too bad i hid a boot"
+#
+#
+#
+print(palindrome[::-1])

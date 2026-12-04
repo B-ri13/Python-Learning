@@ -5,10 +5,9 @@ longest_german_word = "Donaudampfschifffahrtsgesellschaftskapitänskajütentürs
 longest_hungarian_word = "Megszentségteleníthetetlenségeskedéseitekért"
 longest_finnish_word = "Lentokonesuihkuturbiinimoottoriapumekaanikkoaliupseerioppilas"
 strong_password = "%8Ddb^ca<*'{9pur/Y(8n}^QPm3G?JJY}\(<bCGHv^FfM}.;)khpkSYTfMA@>N"
-
-
-
-
+#
+#
+#
 print(len(longest_german_word))
 print(len(longest_hungarian_word))
 print(len(longest_finnish_word))

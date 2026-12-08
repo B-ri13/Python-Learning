@@ -22,3 +22,12 @@
 # * * *
 #
 # HINT: Think of nested for loops!
+#
+#
+#
+stars = 5
+
+for row in range(1, stars + 1):
+    for star in range(row):
+        print("*", end=" ")
+    print()

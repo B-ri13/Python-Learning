@@ -8,3 +8,20 @@
 # for example flags and conditional statements.
 
 filename = "operators.pdf"
+#
+#
+#
+extension = ""
+flag = False
+
+for char in filename:
+    if char == ".":
+        flag = True
+        extension = "."
+    elif flag == True:
+        extension += char
+    
+if extension == ".pdf":
+    print("This is a PDF file")
+else:
+    Print("This is not a PDF file")

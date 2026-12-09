@@ -3,3 +3,9 @@
 # If a user enters more than one name, e.g. "firstname lastname",
 # then use only their first name to overstep some personal boundaries
 # in your welcome message.
+#
+#
+#
+name = "B Ri"
+
+print(name.split())

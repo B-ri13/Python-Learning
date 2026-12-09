@@ -4,3 +4,13 @@
 # String input: hello world
 # Letter input: o
 # Result: 4
+#
+#
+#
+text = input("String input: ")
+letter = input("Letter input: ")
+
+result = text.index(letter)
+
+print("Result:", result)
+      

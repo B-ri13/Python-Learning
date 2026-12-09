@@ -4,3 +4,13 @@
 # String input: more python programming please
 # Symbol input: §
 # Result: §ore python progra§§ing please
+#
+#
+#
+text = input("String input: ")
+symbol = input("Symbol input: ")
+
+first_letter = text[0]
+result = text.replace(first_letter, symbol)
+
+print("Result:", result)

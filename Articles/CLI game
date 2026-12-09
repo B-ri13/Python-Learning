@@ -1,0 +1,149 @@
+# Building a Hangman CLI Game in Python
+
+## Introduction
+
+As part of my progress toward becoming a software developer, I've been learning the fundamentals of Python. One of my recent projects was creating a command-line interface (CLI) version of a very old school game Hangman.
+
+The goal of this project was to use several programming concepts I've learned so far and use them to create a functional, interactive game.
+
+## Planning the Game
+
+Before writing the code, I broke the game down into smaller tasks using pseudocode as i was thought to do so. This helped me understand what the program needed to accomplish before figuring out how to start building it.
+
+The main objectives were to:
+
+- Store a secret word.
+- Display the word as a sequence of underscores.
+- Collect guesses from the player.
+- Validate the player's input.
+- Reveal correctly guessed letters.
+- Track the remaining attempts.
+- Determine whether the player wins or loses.
+
+## Setting Up the Game
+
+I started by declaring variables that would store the game's information.
+
+secret_word = "warlock"
+guessed_letters = ""
+tries = 5
+game_running = True
+
+The `secret_word` variable holds the word the player needs to guess. The `guessed_letters` variable stores the letters that have already been entered, while `tries` keeps track of how many incorrect guesses the player has remaining.
+
+The Boolean variable `game_running` determines whether the game should continue.
+
+## Creating the Game Loop
+
+I used a `while` loop to keep the game running until the player either wins or loses.
+
+while game_running:
+
+Inside this loop, the program displays the current progress, asks the player for another letter, and evaluates their guess.
+
+## Displaying the Hidden Word
+
+One of the main challenges was displaying the secret word without revealing the letters that hadn't been guessed.
+
+I accomplished this using a `for` loop and a membership operator.
+
+display = ""
+
+for letter in secret_word:
+    if letter in guessed_letters:
+        display += letter + " "
+    else:
+        display += "_ "
+
+print(display)
+
+The program checks each letter in the secret word. If the player has already guessed that letter, it displays the letter. Otherwise, it displays an underscore.
+
+Heres an example, if the player guesses the letter `a`, the game displays:
+_ _ a _ _ _
+
+## Collecting and Validating User Input
+
+I used Python's `input()` function to collect the player's guesses.
+
+
+guess = input("Guess a letter: ").lower()
+
+The `.lower()` method ensures that uppercase and lowercase guesses are treated the same way.
+
+I also used conditional statements to prevent the player from entering multiple characters, numbers, symbols, or previously guessed letters.
+
+
+if len(guess) != 1 or not guess.isalpha():
+    print("Please enter a single letter.")
+
+elif guess in guessed_letters:
+    print("You already guessed that letter!")
+
+This makes the game more user-friendly and prevents invalid input from counting as an incorrect attempt.
+
+## Checking for Correct Guesses
+
+After validating the input, the program checks whether the guessed letter exists within the secret word.
+
+
+guessed_letters += guess
+
+if guess in secret_word:
+    print("Correct guess!")
+else:
+    print("Incorrect guess!")
+    tries -= 1
+
+If the guess is incorrect, the shorthand assignment operator `-=` decreases the number of remaining attempts by one.
+
+## Winning and Losing the Game
+
+The program uses another Boolean variable to determine whether every letter in the secret word has been guessed.
+
+
+won = True
+
+for letter in secret_word:
+    if letter not in guessed_letters:
+        won = False
+
+If the player successfully guesses every letter, the program displays a winning message. If the player runs out of attempts, the program displays a losing message.
+
+In either situation, setting `game_running` to `False` ends the main game loop.
+
+## What I Learned
+
+This project helped me understand how multiple Python concepts can work together to create an interactive application.
+
+Some of the concepts I practiced include:
+
+- Variables and data types
+- Boolean values and flags
+- While loops and for loops
+- Conditional statements
+- Logical and membership operators
+- String methods
+- String concatenation
+- F-string formatting
+- User input and validation
+
+I also gained a better understanding of how important pseudocode, indentation, and program structure are when developing a larger script.
+
+## Future Improvements
+
+Although the current version of Hangman is relatively simple, there are seva couple features I would like to implement as I continue learning Python:
+
+- Randomly selected words
+- Multiple difficulty levels
+- ASCII Hangman graphics
+- A scoring system
+- Multiple rounds
+- An option to restart the game
+- Different word categories
+
+## Conclusion
+
+Building Hangman was a useful step in my Python learning journey. Instead of practicing programming concepts individually, I was able to combine them into a complete, playable game.
+
+I'm looking forward to expanding my programming knowledge, improving my existing projects, and eventually developing more advanced applications.

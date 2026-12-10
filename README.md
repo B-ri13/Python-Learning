@@ -1,1 +1,82 @@
-# Python-Learning
+# 🐍 Python Learning Portfolio
+
+## About Me
+
+I am an experienced CNC programmer and machinist with a background in manufacturing, CAD/CAM programming, computer hardware, and technical problem-solving.
+
+I am currently expanding my skills into software development through CodingNomads, with a focus on Python programming, automation, and building practical applications.
+
+This repository documents my programming journey, coursework, personal projects, and technical articles.
+
+## 🎓 Education
+
+**CodingNomads — Python Programming**
+
+- ✅ Python 101 — Completed
+- 🔄 Continuing Python education
+
+## 🛠️ Technical Skills
+
+- Python Programming
+- Git and GitHub
+- Visual Studio Code
+- GitHub Codespaces
+- Command-Line Interfaces (CLI)
+- Filesystem Automation
+- Debugging and Troubleshooting
+- Mastercam
+- Autodesk Fusion 360
+- CNC Programming
+
+## 💻 Python Projects
+
+| Project | Description |
+|---|---|
+| [Hangman](my_projects/hangman.py) | Interactive command-line word guessing game. |
+| [Text Adventure](my_projects/command_line_text_game.py) | Fantasy-themed interactive adventure game. |
+| [Caesar Cipher](my_projects/caesar_cipher.py) | Text encryption using character shifting. |
+| [Number Guessing Game](my_projects/number_guessing_game_with_limited_tries.py) | Random number guessing game with limited attempts. |
+| [Screenshot Organizer](my_projects/screenshot_organizer.py) | Automatically moves PNG files into a designated directory. |
+| [File Renamer](my_projects/file_renamer.py) | Automatically renames files using an incrementing counter. |
+| [File Search](my_projects/file_search.py) | Searches nested directories for files. |
+| [Trip Cost Calculator](my_projects/trip_cost_calculater.py) | Calculates estimated fuel consumption and travel costs. |
+
+## 📚 CodingNomads Coursework
+
+My coursework covers the following Python fundamentals:
+
+- Variables and Data Types
+- Numbers and Mathematics
+- Strings and Text Manipulation
+- Operators and Boolean Logic
+- Conditional Statements
+- For and While Loops
+- User Input and String Formatting
+- Python Modules
+- Filesystem Automation
+- Git and Version Control
+
+[View my Python 101 labs](resources/python-101-main)
+
+## 📝 Technical Articles
+
+- [Building a CLI Game in Python](Articles/CLI%20game)
+- [Building a File Mover Script with Python](Articles/file_mover)
+
+## 🎯 Learning Goals
+
+- Advance my Python programming skills.
+- Develop practical automation applications.
+- Learn object-oriented programming.
+- Work with APIs and databases.
+- Develop software and web applications.
+- Build a professional software development portfolio.
+- Transition into a technology-focused career.
+
+## 🚀 Repository Status
+
+This repository is actively maintained and will continue to grow as I progress through my programming education and develop new projects.
+
+---
+
+*Combining manufacturing experience with software development to solve real-world problems through technology.*

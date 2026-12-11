@@ -22,3 +22,25 @@ office = [
     {"full_name": "Creed Bratton", "item": "mung beans"},
     {"full_name": "Darryl Philbin", "item": "forklift"},
 ]
+#
+#
+#
+
+# Loop through each dictionary in the list
+for person in office:
+    
+    # Split the full name
+    names = person["full_name"].split()
+    
+    # Get the first and last names
+    first_name = names[0]
+    last_name = names[-1].upper()
+    
+    #Get the favorite office supply
+    item = person["item"]
+    
+    # Format the name
+    full_name = f"{last_name}, {first_name}"
+    
+    # Print the formatted information
+    print(f"{full_name:<25} {item}")

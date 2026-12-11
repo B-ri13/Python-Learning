@@ -17,3 +17,25 @@ from resources import randlist
 print(randlist)
 
 # Write your code below here
+#
+#
+#
+
+# Sort the numbers
+randlist.sort()
+
+# Create an empty list
+paired_numbers = []
+
+# Store the numbers in tuples of two 
+for i in range(0, len(randlist), 2):
+    if i + 1 < len(randlist):
+        pair = (randlist[i], randlist[i +1])
+    else:
+        pair = (randlist[i], 0)
+        
+    paired_numbers.append(pair)
+
+# Print each tuple
+for pair in paired_numbers:
+    print(pair)    

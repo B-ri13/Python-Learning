@@ -8,3 +8,17 @@
 from resources import randlist
 
 print(randlist)
+#
+#
+#
+
+# Find the largest number
+print(f"Largest number: {max(randlist)}")
+
+# Calculate the product of all the numbers
+product = 1 
+
+for number in randlist:
+    product *= number 
+    
+print(f"Product: {product}")

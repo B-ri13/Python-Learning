@@ -6,3 +6,11 @@
 # but try to do it using a list comprehension.
 
 word = "codingnomads"
+#
+#
+#
+
+letters = [letter for letter in word]
+
+print(letters)
+

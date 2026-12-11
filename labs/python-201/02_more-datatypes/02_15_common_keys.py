@@ -9,3 +9,23 @@
 
 dict_1 = {"a": 1, "b": 2, "c": 3}
 dict_2 = {"a": 2, "c": 4 , "d": 2}
+#
+#
+#
+
+# Create a empty dictionary
+result = {}
+
+# Add keys and values from the first dictionary
+for key, value in dict_1.items():
+    result[key] = value
+    
+# Combine the second dictionary with the first
+for key, value in dict_2.items():
+    if key in result:
+        result[key] += value
+    else:
+        result[key] = value
+        
+# Print the combined dictonary
+print(result)        

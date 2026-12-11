@@ -16,3 +16,22 @@ famous_quotes = [
     {"full_name": "Nathan Myhrvold", "quote": "Software is a gas; it expands to fill its container."},
     {"full_name": "Alan Bennett", "quote": "Standards are always out of date.  That’s what makes them standards."}
 ]
+#
+#
+#
+
+# Loop through each dictionary in the list
+for person in famous_quotes:
+    
+    #Split the full name
+    names = person["full_name"].split()
+    
+    # Get the first and last names
+    first_name = names[0]
+    last_name = names[-1]
+    
+    # Get the quote
+    quote = person["quote"]
+    
+    # Print the formatted quote
+    print(f'"{quote}" - {last_name}, {first_name}')

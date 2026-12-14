@@ -13,7 +13,7 @@ This repository documents my programming journey, coursework, personal projects,
 **CodingNomads — Python Programming**
 
 - ✅ Python 101 — Completed
-- 🔄 Continuing Python education
+- 🔄 Python 201 — In Progress
 
 ## 🛠️ Technical Skills
 
@@ -56,7 +56,8 @@ My coursework covers the following Python fundamentals:
 - Filesystem Automation
 - Git and Version Control
 
-[View my Python 101 labs](resources/python-101-main)
+- [Python 101 Labs — Completed](labs/python-101)
+- [Python 201 Labs — In Progress](labs/python-201)
 
 ## 📝 Technical Articles
 

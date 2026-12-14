@@ -42,7 +42,7 @@ This repository documents my programming journey, coursework, personal projects,
 | [File Renamer](my_projects/python-101/file_renamer.py) | Automatically renames files using an incrementing counter. |
 | [File Search](my_projects/python-101/file_search.py) | Searches nested directories for files. |
 | [Trip Cost Calculator](my_projects/python-101/trip_cost_calculater.py) | Calculates estimated fuel consumption and travel costs. |
-| [CNC Speed and Feed Calculator](my_projects/cnc_speed_feed_calculater.py) | CNC machining calculator project. |
+
 ## 📚 CodingNomads Coursework
 
 My coursework covers the following Python fundamentals:

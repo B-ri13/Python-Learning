@@ -32,15 +32,17 @@ This repository documents my programming journey, coursework, personal projects,
 
 | Project | Description |
 |---|---|
-| [Hangman](my_projects/hangman.py) | Interactive command-line word guessing game. |
-| [Text Adventure](my_projects/command_line_text_game.py) | Fantasy-themed interactive adventure game. |
-| [Caesar Cipher](my_projects/caesar_cipher.py) | Text encryption using character shifting. |
-| [Number Guessing Game](my_projects/number_guessing_game_with_limited_tries.py) | Random number guessing game with limited attempts. |
-| [Screenshot Organizer](my_projects/screenshot_organizer.py) | Automatically moves PNG files into a designated directory. |
-| [File Renamer](my_projects/file_renamer.py) | Automatically renames files using an incrementing counter. |
-| [File Search](my_projects/file_search.py) | Searches nested directories for files. |
-| [Trip Cost Calculator](my_projects/trip_cost_calculater.py) | Calculates estimated fuel consumption and travel costs. |
-
+| [Hangman](my_projects/python-101/cli-games/hangman.py) | Interactive command-line word guessing game. |
+| [Dungeons & Dragons](my_projects/python-101/cli-games/dungeons_and_dragons.py) | Fantasy-themed interactive adventure game. |
+| [Guess the Word](my_projects/python-101/cli-games/guess_the_word.py) | Word guessing game with hints. |
+| [Number Guessing Game](my_projects/python-101/cli-games/number_guessing_game.py) | Random number guessing game. |
+| [Limited Tries Number Game](my_projects/python-101/cli-games/number_guessing_game_with_limited_tries.py) | Number guessing game with limited attempts. |
+| [Caesar Cipher](my_projects/python-101/caesar_cipher.py) | Text encryption using character shifting. |
+| [Screenshot Organizer](my_projects/python-101/screenshot_organizer.py) | Automatically moves PNG files into a designated directory. |
+| [File Renamer](my_projects/python-101/file_renamer.py) | Automatically renames files using an incrementing counter. |
+| [File Search](my_projects/python-101/file_search.py) | Searches nested directories for files. |
+| [Trip Cost Calculator](my_projects/python-101/trip_cost_calculater.py) | Calculates estimated fuel consumption and travel costs. |
+| [CNC Speed and Feed Calculator](my_projects/cnc_speed_feed_calculater.py) | CNC machining calculator project. |
 ## 📚 CodingNomads Coursework
 
 My coursework covers the following Python fundamentals:

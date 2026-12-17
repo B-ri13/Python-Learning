@@ -4,8 +4,25 @@
 
 example_list = [1, 2, 3, 4, 5, 6, 7]
 
-def stats():
-  # define the function here
-  pass
-
+def stats(numbers):
+  
+  # Find the maximum number
+  maximum = max(numbers)
+  
+  # Find the minimum number
+  minimum = min(numbers)
+  
+  # Find the average
+  average = sum(numbers) / len(numbers)
+  
+  # Find the sum
+  total = sum(numbers)
+  
+  #Print the results
+  print(f"Maximum: {maximum}")
+  print(f"Minimum: {minimum}")
+  print(f"Average: {average}")
+  print(f"Sum: {total}")
+  
 # call the function below here
+stats(example_list)

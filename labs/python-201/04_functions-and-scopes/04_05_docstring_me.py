@@ -3,7 +3,14 @@
 # and what it returns.
 
 def km_to_miles(km):
-    """Add your docstring here."""
+    """Convert kilometers to miles using an approximate conversion factor.
+    
+    arges:
+        km (float): The distance in kilometers.
+        
+    Returns:
+        float: The converted distance in miles.
+    """
     miles = km * 0.6
     return miles
 

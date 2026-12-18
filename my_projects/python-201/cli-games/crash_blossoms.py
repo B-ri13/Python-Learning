@@ -15,7 +15,7 @@ def title_case(text: str) -> str:
     Returns:
         str: The formatted headline.
     """
-    #Words that should remain loweecase unless first or last
+    #Words that should remain lowercase unless first or last
     exceptions = { 
         "a,", "an", "the", "and", "but", "or",
         "in", "on", "at", "to", "of", "for",

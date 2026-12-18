@@ -8,3 +8,6 @@ __pycache__/
 # Virtual environments
 .venv/
 venv/
+
+# Dungeons and Dragons save files
+dungeons_save_v3.json

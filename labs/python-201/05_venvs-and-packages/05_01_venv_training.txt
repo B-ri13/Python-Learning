@@ -10,3 +10,20 @@ Create a new folder. Inside of that folder:
 
 
 # Its in Python-Learning/my_projects/python-201
+
+
+# Virtual Environment Setup
+
+I am using an existing persistent Python virtual environment
+called python-learning on my HomeBase server.
+
+Environment location:
+    /config/venvs/python-learning
+
+Activation command:
+    source /config/venvs/python-learning/bin/activate
+
+Python interpreter:
+    /config/venvs/python-learning/bin/python
+
+Virtual environment active: True

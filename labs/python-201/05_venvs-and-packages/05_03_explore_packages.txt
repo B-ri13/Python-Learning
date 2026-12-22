@@ -6,3 +6,77 @@ skills and add "Python package" to the search query.
 - Check out its documentation and their "Getting Started" guide
   and code examples, if there are any.
 - Can you get some basic functionality of the package to work locally?
+#
+#    
+#    
+
+# Python Package Research
+
+Package name: psutil
+Search query: Python package for system monitoring
+
+PyPI:
+https://pypi.org/project/psutil/
+
+Documentation:
+https://psutil.readthedocs.io/en/stable/
+
+GitHub:
+https://github.com/giampaolo/psutil
+
+
+# Package Description
+
+I discovered psutil, a Python package that allows programs
+to collect system information, including CPU usage, memory
+usage, disk space, network activity, and system uptime.
+
+
+# Virtual Environment
+
+I used my existing Python virtual environment called
+python-learning.
+
+Activation command:
+source /config/venvs/python-learning/bin/activate
+
+Installation command:
+python -m pip install psutil
+
+
+# Project Implementation
+
+I created a System Monitor V1 application using psutil.
+
+Project location:
+my_projects/python-201/system-monitor/system_monitor_v1.py
+
+The program displays:
+- CPU utilization
+- Logical CPU cores
+- RAM usage
+- Available memory
+- Disk usage and available storage
+- Network activity totals
+- System uptime
+
+The user can refresh the information or quit the program.
+
+
+# Results
+
+I successfully installed psutil and tested my application
+on my local HomeBase server.
+
+The program works correctly and displays system information
+without saving or transmitting any personal data.
+
+I also created a requirements.txt file so other users can
+install the required dependency.
+
+
+# Conclusion
+
+This exercise taught me how to research external Python
+packages, read documentation, install dependencies, and
+implement package functionality in my own application.

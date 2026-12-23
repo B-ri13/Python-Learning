@@ -12,3 +12,27 @@
 # {0: [0, 0, 0], 1: [0, 0, 1], 2: [0, 1, 0], 3: [0, 1, 1], ...,
 # 7: [1, 1, 1], 8: [1, 0, 0, 0], 9: [1, 0, 0, 1], ...,
 # 999: [1, 1, 1, 1, 1, 0, 0, 1, 1, 1]}
+#
+#
+#
+
+# Convert integers into lists of decimal digits
+decimal: dict[int, list[int]] = {
+    number: [int(digit) for digit in str(number)]
+    for number in range(1000)
+}
+
+# Display the base 10 dictionary
+print("\n--- Base ---")
+print(decimal)
+
+
+# Convert integers into lists of binary digits
+binary: dict[int, list[int]] = {
+    number: [int(digit) for digit in format(number, "03b")]
+    for number in range(1000)
+}
+
+# Display the base 2 dictionary
+print("\n--- Base ---")
+print(binary)

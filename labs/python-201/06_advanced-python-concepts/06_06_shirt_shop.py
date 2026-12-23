@@ -3,3 +3,10 @@
 
 colors = ["neon orange", "spring green"]
 sizes = ["S", "M", "L"]
+
+
+# Generate every combination of color and size
+shirts = [(color, size) for color in colors for size in sizes]
+
+# Display the available shirt combo
+print(shirts)

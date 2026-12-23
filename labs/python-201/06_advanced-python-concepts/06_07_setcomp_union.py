@@ -10,3 +10,7 @@
 
 s = {1, 2, 3, 4}
 t = {2, 3, 4, 5, 7}
+
+
+# Combine both sets, filter, ajd square the remaining numbers
+print({n ** 2 for n in s | t if n > 2})

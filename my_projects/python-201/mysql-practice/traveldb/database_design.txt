@@ -1,0 +1,81 @@
+Travel Company Database
+=======================
+
+
+Table: Employees
+----------------
+employee_id INT AUTO_INCREMENT PRIMARY KEY
+first_name VARCHAR(100) NOT NULL
+last_name VARCHAR(100) NOT NULL
+email VARCHAR(150) NOT NULL
+phone VARCHAR(20) NOT NULL
+job_title VARCHAR(100) NOT NULL
+hire_data DATE NOT NULL
+
+Tabel Customers
+---------------
+customer_id INT AUTO_INCREMENT PRIMARY KEY
+first_name VARCHAR(100) NOT NULL
+last_name VARCHAR(100) NOT NULL
+email VARCHAR(150) NOT NULL
+phone VARCHAR(20) NOT NULL
+date_of_birth DATE NOT NULL
+registration_date DATETIME NOT NULL
+
+Table: Destinations
+-------------------
+destination_id INT AUTO_INCREMENT PRIMARY KEY
+country VARCHAR(100) NOT NULL
+city VARCHAR(100) NOT NULL
+description VARCHAR(500)
+
+Table: Tours
+-------------
+tour_id INT AUTO_INCREMENT PRIMARY KEY
+destination_id INT NOT NULL FOREIGN KEY REFERENCES Destinations(destination_id)
+tour_name VARCHAR(150) NOT NULL
+description VARCHAR(500)
+start_date DATE NOT NULL
+end_date DATE NOT NULL
+price DECIMAL(10,2) NOT NULL
+max_travelers INT NOT NULL
+
+Table: Bookings
+---------------
+booking_id INT AUTO_INCREMENT PRIMARY KEY
+customer_id INT NOT NULL FOREIGN KEY REFERENCES Customers(customer_id)
+tour_id INT NOT NULL FOREIGN KEY REFERENCES Tours(tour_id)
+booking_date DATETIME NOT NULL
+number_of_travelers INT NOT NULL
+total_price DECIAML(10,2) NOT NULL
+booking_status VARCHAR(30) NOT NULL
+
+Table: Payments
+---------------
+payment_id INT AUTO_INCREMENT PRIMARY KEY
+booking_id INT NOT NULL FOREIGN KEY REFERENCES Bookings(booking_id)
+payment_date DATETIME NOT NULL
+amount DECIMAL(10,2) NOT NULL
+payment_method VARCHAR(50) NOT NULL
+payment_status VARCHAR(30) NOT NULL
+
+Table: Hotels
+-------------
+hotel_id INT AUTO_INCREMENT PRIMARY KEY
+destination_id INT NOT NULL FOREIGN KEY REFERENCES Destinations(destination_id)
+hotel_name VARCHAR(150) NOT NULL
+address VARCHAR(250) NOT NULL
+phone VARCHAR(20)
+price_per_night DECIMAL(10,2) NOT NULL
+
+Table: Tour Guides
+------------------
+guide_id INT AUTO_INCREMENT PRIMARY KEY
+employee_id INT NOT NULL FOREIGN KEY REFERENCES Employeess(employee_id)
+tour_id INT NOT NULL FOREIGN KEY REFERENCES Tours(tour_id)
+
+Table: Tour Hotels
+------------------
+tour_hotel_id INT AUTO_INCREMENT PRIMARY KEY
+tour_id INT NOT NULL FOREIGN KEY REFERENCES Tours(tour_id)
+hotel_id INT NOT NULL FOREIGN KEY REFERENCES Hotels(hotel_id)
